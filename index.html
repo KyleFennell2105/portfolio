@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyle Fennell</title>
+
+    <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet"/>
+
+    <link href="css/style.css" rel="stylesheet">
+
+    <script crossorigin="anonymous" defer="" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script defer src="scripts/myScripts.js"></script>
+</head>
+<body>
+    
+        <nav id="navbar-main" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Primary navigation">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#home">Kyle Fennell</a>
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                        aria-controls="mainMenu" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+    <main>
+        <section id="home" class="hero section-pad">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <h1 class="fw-bold">Hi, I'm Kyle Fennell</h1>
+                        <p class="lead">I'm a 4th year Computing with software development student at TU Dublin</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a class="btn btn-primary btn-lg" href="#projects">View my projects</a>
+                            <button type="button" class="btn btn-outline-dark btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">Contact me</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 text-center">
+                        <img src="images/me.png" class="img-fluid rounded hero-photo" alt="Photo of kyle">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-pad section-tint">
+            <div class="container">
+                <h2 class="section-title">About me</h2>
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <p>I'm a 4th year student in Technological University Dublin.</p>
+                        <p>I recently completed a six month internship at IBM where I gained valuable experience working in a test automation team developing my skills in test automation, debugging and regression testing.</p>
+
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-header fw-bold">Quick facts</div>
+                            <ul class="list-group">
+                                <li class="list-group-item"><strong>Based in: </strong>Dublin, Ireland</li>
+                                <li class="list-group-item"><strong>Studying: </strong>Computing with Software Development</li>
+                                <li class="list-group-item"><strong>Experience: </strong>Six month internship at IBM</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section-pad">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5>Computing with Software Development</h5>
+                                <p>Technological University Dublin</p>
+                                <p>2023 to 2027</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <!--table responsive lets phones scroll the table sideways -->
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Module</th>
+                                        <th>Grades</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Software Architecture</td>
+                                        <td>CA1: B3, CA2: B2, CA3: A1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Data Visualisation</td>
+                                        <td>CA1: A2, CA2: TBC</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Algorithmic Analysis</td>
+                                        <td>CA: B, Exam: TBC</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Enterprise Architecture</td>
+                                        <td>TBC</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Deep learning and ML Ops</td>
+                                        <td>TBC</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Final Project</td>
+                                        <td>TBC</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-pad section-tint">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <p>Choose a project filter.</p>
+
+                <div class="btn-group mb-4" role="group" aria-label="Projects filter">
+                    <button type="button" class="btn btn-dark active" data-filter="all">All</button>
+                    <button type="button" class="btn btn-outline-dark" data-filter="data">Data</button>
+                    <button type="button" class="btn btn-outline-dark" data-filter="web">Web</button>
+                    <button type="button" class="btn btn-outline-dark" data-filter="software">Software</button>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 g-4">
+
+                    <div class="col project-item" data-category="software">
+                        <div class="card h-100">
+                            <img src="images/MovieLog.png" class="card-img-top" alt="screenshot of my Movielog project">
+                            <div class="card-body">
+                                <h5>Movielog</h5>
+                                <p>This is my letterboxd style app that lets you search for movies and review them or add them to a watchlist</p>
+                            </div>
+                            <div class="card-footer">
+                                <button type="button" class="btn btn-outline-dark btn-sm" 
+                                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                                        data-title="MovieLog" data-description="I made MovieLog using Blazor, C# and Playwright and it is hosted on azure here: https://brave-wave-090835e10.5.azurestaticapps.net">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col project-item" data-category="web">
+                        <div class="card h-100">
+                            <img src="images/portfolio.png" class="card-img-top" alt="screenshot of portfolio">
+                            <div class="card-body">
+                                <h5>Portfolio</h5>
+                                <p>This is my online portfolio with education, contact, and experience details. It's built using bootstrap.</p>
+                            </div>
+                            <div class="card-footer">
+                                <button type="button" class="btn btn-outline-dark btn-sm" 
+                                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                                        data-title="Portfolio" data-description="A one page portfolio built with HTML, CSS, Bootstrap and Javascript.">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col project-item" data-category="data">
+                        <div class="card h-100">
+                            <img src="images/steam.png" class="card-img-top" alt="screenshot of my steam dashboard project">
+                            <div class="card-body">
+                                <h5>Steam Dashboard</h5>
+                                <p>A one screen tablau dashboard showing visualisations of steam games released between 2004 and 2018</p>
+                            </div>
+                            <div class="card-footer">
+                                <button type="button" class="btn btn-outline-dark btn-sm" 
+                                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                                        data-title="Steam Dashboard" data-description="I built a Tableau Dashboard from a public dataset. The dashboard shows how releases, prices and owners have changed.">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section-pad">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5>IBM</h5>
+                                <p>QA Engineer</p>
+                                <p>Jan-July 2026 six month internship</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="accordion" id="experienceAccordion">
+
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#expOne"
+                                            aria-expanded="true" aria-controls="expOne">
+                                    What I did
+                                    </button>
+                                </h3>
+                                <div id="expOne" class="accordion-collapse collapse show"
+                                    data-bs-parent="#experienceAccordion">
+                                    <div class="accordion-body">
+                                        I worked as part of an Automation IVT team for AIOps. I developed and maintained automated tests for features, investigated test failures, validated hotfixes and contributed to QA documentation.
+                                    </div>
+                            
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#expTwo"
+                                            aria-expanded="false" aria-controls="expTwo">
+                                    What I learned
+                                    </button>
+                                </h3>
+                                <div id="expTwo" class="accordion-collapse collapse"
+                                    data-bs-parent="#experienceAccordion">
+                                    <div class="accordion-body">
+                                        I gained experience working in a professional software development environment and collaborating with a team. I strengthened my Python programming skills and automated testing skills. I learned how to debug and investigate failures and gained some experience with CI/CD workflows. 
+                                    </div>
+                            
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#expThree"
+                                            aria-expanded="false" aria-controls="expThree">
+                                    Tools and technologies
+                                    </button>
+                                </h3>
+                                <div id="expThree" class="accordion-collapse collapse"
+                                    data-bs-parent="#experienceAccordion">
+                                    <div class="accordion-body">
+                                        Python, Behave, Jenkins, Git, Jira
+                                    </div>
+                            
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-pad section-tint">
+            <div class="container">
+                <h2 class="section-title">Skills and Achievements</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-header fw-bold">Skills</div>
+                            <ul class="list-group">
+                                <li class="list-group-item">C#</li>
+                                <li class="list-group-item">Python</li>
+                                <li class="list-group-item">HTML, CSS</li>
+                                <li class="list-group-item">Bootstrap</li>
+                                <li class="list-group-item">Javascript</li>
+                                <li class="list-group-item">Java</li>
+                                <li class="list-group-item">Tableau</li>
+                                <li class="list-group-item">Automated testing with behave and playwright</li>
+                            </ul>
+                            
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-header fw-bold">Achievements</div>
+                            <ul class="list-group">
+                                <li class="list-group-item">Completed a 6 month internship in IBM</li>
+                                <li class="list-group-item">Deployed a movie website using Azure</li>
+                                <li class="list-group-item">Passed my semester 1 project review</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>  
+            </div>
+        </section>
+
+        <section id="contact" class="section-pad">
+            <div class="container">
+                <h2 class="section-title">Contact me</h2>
+                <p>You can reach me using any of the details below.</p>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <ul class="list-group">
+                            <li class="list-group-item"><strong>Email: </strong>X00211870@mytudublin.ie</li>
+                            <li class="list-group-item"><strong>LinkedIn: </strong><a href="https://ie.linkedin.com/in/kyle-howe-fennell">My LinkedIn</a></li>
+                            <li class="list-group-item"><strong>Github: </strong><a href="https://github.com/KyleFennell2105">My Github</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section id="hobbies" class="section-pad section-tint">
+            <div class="container">
+                <h2 class="section-title">Hobbies and interests</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="images/ufc.png" alt="UFC">
+                            <div class="card-body">
+                                <h5>UFC</h5>
+                                <p>I love watching the ufc and I also do mixed martial arts.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="images/dune.png" alt="dune poster">
+                            <div class="card-body">
+                                <h5>Cinema</h5>
+                                <p>I enjoy watching movies in the cinema. My favourite is Dune</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="images/cooking.png" alt="Cooking">
+                            <div class="card-body">
+                                <h5>Cooking</h5>
+                                <p>I love cooking. steak is my favourite</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="images/gaming.png" alt="Gaming">
+                            <div class="card-body">
+                                <h5>Gaming</h5>
+                                <p>I enjoy playing online games with my friends in my free time.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <div class="modal fade" id="projectModal" tabindex="-1"
+        aria-labelledby="projectModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content p-4">
+                <button type="button" class="btn-close ms-auto"
+                        data-bs-dismiss="modal" aria-label="close"></button>
+                <h2 class="h4 mt-3" id="projectModalTitle"></h2>
+                <p id="projectModalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="contactModal" tabindex="-1"
+        aria-labelledby="contactModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content p-4">
+                <button type="button" class="btn-close ms-auto"
+                        data-bs-dismiss="modal" aria-label="close"></button>
+                <h2 class="h4 mt-3" id="contactModalTitle">Contact Me</h2>
+                <ul class="list-group">
+                    <li class="list-group-item"><strong>Email: </strong>X00211870@mytudublin.ie</li>
+                    <li class="list-group-item"><strong>LinkedIn: </strong><a href="https://ie.linkedin.com/in/kyle-howe-fennell">My LinkedIn</a></li>
+                    <li class="list-group-item"><strong>Github: </strong><a href="https://github.com/KyleFennell2105">My Github</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

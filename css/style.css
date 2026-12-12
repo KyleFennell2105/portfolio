@@ -1,0 +1,31 @@
+.section-pad {
+    padding: 80px 0;
+}
+
+.section-tint {
+    background: #f8f9fa;
+}
+
+.section-title {
+    font-weight: 800;
+    margin-bottom: 2rem;
+}
+
+.hero {
+    background: #e9ecef;
+}
+.hero-photo {
+    max-width: 320px;
+    max-height: 320px;
+    border: 6px solid #ffffff;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+
+@media (max-width: 575.98px) {
+  .section-pad { padding: 60px 0; }
+}
